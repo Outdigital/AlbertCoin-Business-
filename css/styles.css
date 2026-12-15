@@ -1,0 +1,176 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #100b20;
+  color: #f5f2ff;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #170f2d;
+  border-bottom: 1px solid #30204e;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.logo span,
+.hero h1 span {
+  color: #a77aff;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #d5c9ed;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #a77aff;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background: linear-gradient(145deg, #21113f, #100b20);
+}
+
+.eyebrow {
+  color: #ad83ff;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: clamp(36px, 6vw, 62px);
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.intro {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: #c8bfd9;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 26px;
+  background: #8754dc;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #a77aff;
+}
+
+.section {
+  padding: 85px 8%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+h2 {
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.service {
+  background: #1c1430;
+  border: 1px solid #35234f;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.service h3 {
+  color: #b18aff;
+  margin-bottom: 12px;
+}
+
+.service p,
+.section > p:not(.eyebrow) {
+  color: #c8bfd9;
+}
+
+.highlight {
+  background: #1b1230;
+  border-radius: 14px;
+  padding: 55px;
+}
+
+.notice {
+  margin-top: 22px;
+  font-size: 13px;
+}
+
+.contact {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  background: #170f2d;
+  color: #aaa0bf;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 85px 20px;
+  }
+
+  .highlight {
+    padding: 30px;
+  }
+}
